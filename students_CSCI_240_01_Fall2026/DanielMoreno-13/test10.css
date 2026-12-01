@@ -1,0 +1,217 @@
+.sidebar {
+    height: 100%;
+    width: 220px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: aqua;
+    padding: 20px;
+    
+
+}
+
+footer {
+    color: plum;
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 40px;
+    font-size: 200%;
+
+}
+
+body {
+    margin-left: 15%;
+    padding: 20px;
+}
+
+
+h1 {
+    background-color: aquamarine;
+    color: green;
+    text-align: center;
+    font-size: 500%;
+}
+
+ h2 {
+    color: green;
+    text-align: center;
+    font-size: 400%;
+}
+
+p {
+    text-align: center;
+    font-size: 150%;
+    border: 2px solid black;
+    width: 40%;
+    margin: 0 auto;
+}
+
+nav {
+    text-align: center;
+
+}
+
+.content {
+    background-color: greenyellow;
+    border: 2px solid;
+    padding: 8px;
+    width: 30%;
+}
+.Attractions {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: azure;
+    padding: 8px;
+    border: 2px solid;
+    text-align: center;
+}
+
+/*Services Page 2  ////////////////////////////////////////////////////////////////////////////////////////// */
+#barbertext,
+#beautytext,
+#Oiltext,
+#Tiretext,
+#Cartext,
+#Supertext,
+#cleantext,
+#Pettext,
+#HVACtest
+{
+    font-size: 30px;
+}
+
+
+h3 {
+    font-size: 30px;
+}
+
+.plants {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 130px;
+    background-color: greenyellow;
+    border: 2px solid;
+    padding: 8px;
+    width: 30%;
+}
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: aqua;
+    padding: 10px;
+    border: 2px solid;
+    text-align: center;
+}
+
+/*BOOKING pg 3 ///////////////////////////////////*/
+
+#Buissness {
+    display: flex;
+    flex-direction: column;
+}
+
+.personal {
+    display: flex;
+    flex-direction: column;
+}
+
+select {
+    width: 20%;
+    padding: 10px;
+    border: 5px solid black;
+    font-size: 20px;
+}
+
+input[type="date"] {
+    width: 20%;
+    padding: 10px;
+    border: 5px solid black;
+    font-size: 20px;
+}
+
+input[type="time"] {
+    width: 20%;
+    padding: 10px;
+    border: 5px solid black;
+    font-size: 20px;
+}
+
+input[type="text"] {
+    width: 20%;
+    padding: 10px;
+    border: 5px solid black;
+    font-size: 20px;
+}
+
+input[type="email"] {
+    width: 20%;
+    padding: 10px;
+    border: 5px solid black;
+    font-size: 20px;
+}
+
+input[type="tel"] {
+    width: 20%;
+    padding: 10px;
+    border: 5px solid black;
+    font-size: 20px;
+}
+
+/*DASHBOARD pg4 //////////////////////////////////////////////////////////*/
+
+h4 {
+    color: green;
+    text-align: center;
+    font-size: 50px;
+}
+
+.appointments {
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    margin: 0 auto;
+    gap: 50px;
+}
+.pending, .current {
+    border: 5px solid aqua;
+    padding: 10px;
+    width: 200%;
+    overflow-wrap: break-word;
+}
+
+
+.info {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    color: green;
+    border: 10px green;
+    padding: 10px;
+}
+
+/* REMINDERS ///////////////////////////////////////////////////////////*/
+
+.Upcoming {
+    border: 5px solid aqua;
+    padding: 10px;
+    overflow-wrap: break-word;
+}
+
+/* PRICING /////////////////////////////////////////////////////////////////*/
+
+table {
+    width: 100%;
+    border: 5px solid aqua;
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+}
