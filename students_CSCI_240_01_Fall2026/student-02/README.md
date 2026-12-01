@@ -1,1 +1,1 @@
-my Number : Student 02 , My Name : Alhairi Faisal
+My Number: Student 02, My Name: Faisal Alhajri
